@@ -1,5 +1,4 @@
-[16:49, 12/6/2026] Klaus Dragjoshi: run_detyra_2()
-[16:51, 12/6/2026] Klaus Dragjoshi: # Simulime dhe Machine Learning në Fizikë dhe Shkenca Kompjuterike
+ Klaus Dragjoshi: # Simulime dhe Machine Learning në Fizikë dhe Shkenca Kompjuterike
 
 *Autori:* Klaus Dragjoshi  
 *Mjedisi:* Python i pastër (vetëm libraria standarde: csv, math, random, time) — i përshtatshëm për Jupyter Notebook / JupyterLite dhe ekzekutim pa librari të jashtme.
